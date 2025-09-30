@@ -7,16 +7,16 @@ Aplikasi counter menggunakan Jetpack Compose dengan dua tombol: Tambah (+) dan K
 ### MainActivity.kt
 
 #### Implementasi State Management
+##### **1. State Declaration**
 ```kotlin
-//State Declaration
 var isRed by remember { mutableStateOf(true) }
 ```
 1. mutableStateOf(0): Membuat state yang dapat berubah dengan nilai awal true
 2. remember: Memastikan state bertahan saat recomposition
 3. by: Memungkinkan akses langsung ke nilai tanpa .value
 
+##### **2. Reactive UI Pattern**
 ```kotlin
-//Reactive UI Pattern
 val boxColor = if (isRed) Color.Red else Color.Green
 ```
 UI akan mengikuti perubahan state berdasarkan perilaku user secara real-time.
